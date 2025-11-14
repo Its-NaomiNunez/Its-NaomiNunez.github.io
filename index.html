@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Naomi Núñez Ibarra - Desarrolladora Full Stack">
+    <title>Naomi Núñez Ibarra | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Naomi Núñez</a>
+            <ul class="nav__menu" id="nav-menu">
+                <li class="nav__item">
+                    <a href="#home" class="nav__link">Inicio</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#about" class="nav__link">Acerca de</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#skills" class="nav__link">Habilidades</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#projects" class="nav__link">Proyectos</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#contact" class="nav__link">Contacto</a>
+                </li>
+            </ul>
+            <div class="nav__actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M10 15C12.7614 15 15 12.7614 15 10C15 7.23858 12.7614 5 10 5C7.23858 5 5 7.23858 5 10C5 12.7614 7.23858 15 10 15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M10 1V3M10 17V19M19 10H17M3 10H1M16.364 16.364L14.95 14.95M5.05 5.05L3.636 3.636M16.364 3.636L14.95 5.05M5.05 14.95L3.636 16.364" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M18 10.5C17.5 15 13.5 18.5 9 18.5C5 18.5 1.5 15 1.5 11C1.5 6.5 5 2.5 9.5 2C9 4 9.5 6.5 11.5 8.5C13.5 10.5 16 11 18 10.5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero section" id="home">
+            <div class="hero__container container">
+                <div class="hero__content">
+                    <span class="hero__greeting">Hola, soy</span>
+                    <h1 class="hero__title">Naomi Núñez Ibarra</h1>
+                    <p class="hero__description">
+                        Desarrolladora Full Stack enfocada en código limpio, interfaces intuitivas y arquitecturas de backend escalables.
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#contact" class="btn btn--primary">Contáctame</a>
+                        <a href="#projects" class="btn btn--outline">Ver Proyectos</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                    <div class="hero__blob"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <span class="section__subtitle">Introducción</span>
+                <h2 class="section__title">Acerca de Mí</h2>
+                <div class="about__container">
+                    <div class="about__content">
+                        <p class="about__description">
+                            Desarrolladora Full Stack apasionada por crear soluciones digitales que combinan diseño elegante con funcionalidad robusta. Mi enfoque está en escribir código limpio y mantenible, construir interfaces de usuario intuitivas y diseñar arquitecturas de backend escalables.
+                        </p>
+                        <p class="about__description">
+                            Me especializo en tecnologías modernas de desarrollo web y tengo experiencia trabajando en proyectos que van desde aplicaciones web interactivas hasta sistemas backend complejos. Siempre estoy aprendiendo nuevas tecnologías y mejorando mis habilidades.
+                        </p>
+                        <div class="about__info">
+                            <div class="about__box">
+                                <span class="about__box-title">3+</span>
+                                <span class="about__box-text">Años de Experiencia</span>
+                            </div>
+                            <div class="about__box">
+                                <span class="about__box-title">15+</span>
+                                <span class="about__box-text">Proyectos Completados</span>
+                            </div>
+                            <div class="about__box">
+                                <span class="about__box-title">10+</span>
+                                <span class="about__box-text">Clientes Satisfechos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                <span class="section__subtitle">Mi Experiencia</span>
+                <h2 class="section__title">Habilidades Técnicas</h2>
+                <div class="skills__container">
+                    <div class="skills__card">
+                        <div class="skills__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 14L21 9L12 4L3 9L12 14Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M12 14L21 9V15L12 20L3 15V9L12 14Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="skills__title">Frontend</h3>
+                        <div class="skills__list">
+                            <span class="skill__tag">HTML5</span>
+                            <span class="skill__tag">CSS3</span>
+                            <span class="skill__tag">JavaScript</span>
+                            <span class="skill__tag">React</span>
+                            <span class="skill__tag">Vue.js</span>
+                            <span class="skill__tag">TypeScript</span>
+                            <span class="skill__tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__card">
+                        <div class="skills__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                                <path d="M7 7H17M7 12H17M7 17H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="skills__title">Backend</h3>
+                        <div class="skills__list">
+                            <span class="skill__tag">Node.js</span>
+                            <span class="skill__tag">Express</span>
+                            <span class="skill__tag">Python</span>
+                            <span class="skill__tag">Django</span>
+                            <span class="skill__tag">PostgreSQL</span>
+                            <span class="skill__tag">MongoDB</span>
+                            <span class="skill__tag">REST APIs</span>
+                        </div>
+                    </div>
+
+                    <div class="skills__card">
+                        <div class="skills__icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3 class="skills__title">Herramientas</h3>
+                        <div class="skills__list">
+                            <span class="skill__tag">Git</span>
+                            <span class="skill__tag">Docker</span>
+                            <span class="skill__tag">AWS</span>
+                            <span class="skill__tag">Vercel</span>
+                            <span class="skill__tag">Figma</span>
+                            <span class="skill__tag">VS Code</span>
+                            <span class="skill__tag">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <span class="section__subtitle">Mi Trabajo</span>
+                <h2 class="section__title">Proyectos Destacados</h2>
+                <div class="projects__container">
+                    <article class="project__card">
+                        <div class="project__image">
+                            <img src="/placeholder.svg?height=300&width=500" alt="E-Commerce Platform">
+                            <div class="project__overlay">
+                                <a href="#" class="project__button">Ver Proyecto</a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Plataforma E-Commerce</h3>
+                            <p class="project__description">
+                                Plataforma completa de comercio electrónico con panel de administración, procesamiento de pagos y gestión de inventario en tiempo real.
+                            </p>
+                            <div class="project__stack">
+                                <span class="stack__tag">React</span>
+                                <span class="stack__tag">Node.js</span>
+                                <span class="stack__tag">MongoDB</span>
+                                <span class="stack__tag">Stripe</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project__card">
+                        <div class="project__image">
+                            <img src="/placeholder.svg?height=300&width=500" alt="Social Media Dashboard">
+                            <div class="project__overlay">
+                                <a href="#" class="project__button">Ver Proyecto</a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Dashboard Social Analytics</h3>
+                            <p class="project__description">
+                                Dashboard interactivo para análisis de redes sociales con visualización de datos en tiempo real y reportes automatizados.
+                            </p>
+                            <div class="project__stack">
+                                <span class="stack__tag">Vue.js</span>
+                                <span class="stack__tag">Python</span>
+                                <span class="stack__tag">PostgreSQL</span>
+                                <span class="stack__tag">Chart.js</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project__card">
+                        <div class="project__image">
+                            <img src="/placeholder.svg?height=300&width=500" alt="Task Manager">
+                            <div class="project__overlay">
+                                <a href="#" class="project__button">Ver Proyecto</a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Sistema de Gestión de Tareas</h3>
+                            <p class="project__description">
+                                Aplicación colaborativa tipo Kanban para gestión de proyectos con notificaciones en tiempo real y asignación de tareas.
+                            </p>
+                            <div class="project__stack">
+                                <span class="stack__tag">React</span>
+                                <span class="stack__tag">Express</span>
+                                <span class="stack__tag">Socket.io</span>
+                                <span class="stack__tag">Redis</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project__card">
+                        <div class="project__image">
+                            <img src="/placeholder.svg?height=300&width=500" alt="Weather App">
+                            <div class="project__overlay">
+                                <a href="#" class="project__button">Ver Proyecto</a>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">App del Clima</h3>
+                            <p class="project__description">
+                                Aplicación meteorológica con diseño elegante, pronósticos detallados y geolocalización para múltiples ciudades.
+                            </p>
+                            <div class="project__stack">
+                                <span class="stack__tag">TypeScript</span>
+                                <span class="stack__tag">Next.js</span>
+                                <span class="stack__tag">OpenWeather API</span>
+                                <span class="stack__tag">Tailwind</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <span class="section__subtitle">Ponte en Contacto</span>
+                <h2 class="section__title">Trabajemos Juntos</h2>
+                <div class="contact__container">
+                    <div class="contact__info">
+                        <h3 class="contact__info-title">¿Tienes un proyecto en mente?</h3>
+                        <p class="contact__info-description">
+                            Estoy disponible para nuevos proyectos y colaboraciones. No dudes en contactarme si quieres construir algo increíble juntos.
+                        </p>
+                        <div class="contact__cards">
+                            <div class="contact__card">
+                                <svg class="contact__card-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M3 8L10.89 13.26C11.5417 13.6783 12.4583 13.6783 13.11 13.26L21 8M5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <div>
+                                    <h4 class="contact__card-title">Email</h4>
+                                    <span class="contact__card-data">naomi.nunez@email.com</span>
+                                </div>
+                            </div>
+                            <div class="contact__card">
+                                <svg class="contact__card-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                    <path d="M17 2H7C5.89543 2 5 2.89543 5 4V20C5 21.1046 5.89543 22 7 22H17C18.1046 22 19 21.1046 19 20V4C19 2.89543 18.1046 2 17 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M12 18H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                                <div>
+                                    <h4 class="contact__card-title">WhatsApp</h4>
+                                    <span class="contact__card-data">+52 123 456 7890</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact__form" id="contact-form">
+                        <div class="contact__form-group">
+                            <label for="name" class="contact__form-label">Nombre</label>
+                            <input type="text" id="name" name="name" class="contact__form-input" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="contact__form-group">
+                            <label for="email" class="contact__form-label">Email</label>
+                            <input type="email" id="email" name="email" class="contact__form-input" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="contact__form-group">
+                            <label for="message" class="contact__form-label">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" class="contact__form-input contact__form-textarea" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--block">
+                            Enviar Mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <h3 class="footer__title">Naomi Núñez Ibarra</h3>
+                    <p class="footer__description">Desarrolladora Full Stack</p>
+                </div>
+                <div class="footer__social">
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="GitHub">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.463-1.11-1.463-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Twitter">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copy">
+                    &copy; 2025 Naomi Núñez Ibarra. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
